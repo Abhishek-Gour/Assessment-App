@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": 1,
+    "question": "Which hook is used to manage state in a functional React component?",
+    "options": ["useEffect", "useState", "useRef", "useMemo"],
+    "correctAnswer": "useState"
+  },
+  {
+    "id": 2,
+    "question": "What is JSX in React?",
+    "options": [
+      "A database",
+      "A CSS framework",
+      "A syntax extension for JavaScript",
+      "A testing library"
+    ],
+    "correctAnswer": "A syntax extension for JavaScript"
+  },
+  {
+    "id": 3,
+    "question": "Which hook is designed for managing complex state transitions?",
+    "options": ["useRef", "useReducer", "useMemo", "useId"],
+    "correctAnswer": "useReducer"
+  },
+  {
+    "id": 4,
+    "question": "What is the purpose of useEffect?",
+    "options": [
+      "To define CSS",
+      "To handle side effects",
+      "To create routes",
+      "To compile JSX"
+    ],
+    "correctAnswer": "To handle side effects"
+  },
+  {
+    "id": 5,
+    "question": "Which prop is used to uniquely identify list items in React?",
+    "options": ["id", "key", "ref", "index"],
+    "correctAnswer": "key"
+  },
+  {
+    "id": 6,
+    "question": "What does the Virtual DOM help React do?",
+    "options": [
+      "Manage databases",
+      "Optimize UI updates",
+      "Create server APIs",
+      "Replace JavaScript"
+    ],
+    "correctAnswer": "Optimize UI updates"
+  },
+  {
+    "id": 7,
+    "question": "Which method is commonly used to render arrays of elements in React?",
+    "options": ["filter()", "reduce()", "map()", "find()"],
+    "correctAnswer": "map()"
+  },
+  {
+    "id": 8,
+    "question": "What is the purpose of useRef?",
+    "options": [
+      "Store a mutable value without triggering a re-render",
+      "Always trigger a re-render",
+      "Fetch API data automatically",
+      "Create a Redux store"
+    ],
+    "correctAnswer": "Store a mutable value without triggering a re-render"
+  },
+  {
+    "id": 9,
+    "question": "How should a React component update state based on its previous value?",
+    "options": [
+      "Change the DOM directly",
+      "Use a functional state update",
+      "Modify props",
+      "Reload the browser"
+    ],
+    "correctAnswer": "Use a functional state update"
+  },
+  {
+    "id": 10,
+    "question": "Which statement about React props is correct?",
+    "options": [
+      "Props are normally read-only",
+      "Props always store local state",
+      "Props replace JSX",
+      "Props are browser storage"
+    ],
+    "correctAnswer": "Props are normally read-only"
+  }
+]
