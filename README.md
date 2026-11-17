@@ -12,9 +12,6 @@ A responsive and interactive **Assessment App** built using React.js and Tailwin
 - **Vite** – Provides the development server and build tools.
 
 ## Project Setup Instructions
-
-### Prerequisites
-
 Make sure the following tools are installed on your system:
 
 - Node.js (LTS version recommended)
