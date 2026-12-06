@@ -20,6 +20,6 @@ input {
 
 button:focus-visible,
 input:focus-visible {
-  outline: 3px solid #93c5fd;
+  outline: 3px solid gray;
   outline-offset: 3px;
 }
